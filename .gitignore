@@ -1,0 +1,68 @@
+# PowerShell Scripts
+*.ps1xml
+*.psd1
+*.psm1_backup
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+out/
+
+# Package manager
+node_modules/
+package-lock.json
+yarn.lock
+
+# Personal notes
+notes.txt
+TODO.txt
+NOTES.md
+
+# Sensitive data
+*.secret
+*.key
+credentials/
+secrets/
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
